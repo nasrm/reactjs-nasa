@@ -20,7 +20,7 @@
 
 ## 🌌 About
 
-**APOD Explorer** shows NASA's [Astronomy Picture of the Day](https://apod.nasa.gov/) as a full-screen, high-definition background. Tap the info button to slide in a panel with the date and the astronomer's explanation of what you're looking at.
+**APOD Explorer** shows NASA's [Astronomy Picture of the Day](https://apod.nasa.gov/) as a full-screen, high-definition background. Tap the info button to open a panel with the date and the astronomer's explanation of what you're looking at.
 
 ## ✨ Features
 
